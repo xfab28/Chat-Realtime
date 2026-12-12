@@ -1,0 +1,70 @@
+body {
+    font-family: sans-serif;
+}
+
+.chat {
+    background-image: url(whatssap.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 800px;
+    margin: 20px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.mensajes {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.mensaje-enviado {
+   align-self: flex-end;
+   background-color: #01532a; 
+   padding: 15px;
+   width: fit-content;
+   font-size: 18px;
+   border-top-left-radius: 10px;
+   border-bottom-left-radius: 10px;
+   color: white;
+   border-bottom-right-radius: 10px;
+}
+
+.mensaje-recibido {
+   align-self: flex-start;
+   background-color: #ffffff; 
+   padding: 15px;
+   width: fit-content;
+   font-size: 18px;
+   border-top-right-radius: 10px;
+   border-bottom-left-radius: 10px;
+   border-bottom-right-radius: 10px;
+}
+
+.enviar {
+    display: flex;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+#input-msg {
+    border: none;
+    outline: none;
+    width: 700px;
+    height: 30px;
+    border-radius: 50vh;
+    padding: 10px;
+    background-color: #14241c;
+    color: white;
+    font-size: 18px;
+}
+
+#btn-msg {
+    border: none;
+    background-color: white;
+    border-radius: 20px;
+    width: 120px;
+    font-size: 20px;
+    font-weight: 200;
+}
